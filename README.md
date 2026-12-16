@@ -32,7 +32,7 @@
 
 ## Investigation
 
-On 2026-10-29, multiple failed logon attempts targeting different usernames were recorded on mts-dc.mts.local, consistent with potential brute-force activity. At 06:12:28 UTC, a successful NTLM network logon using the administrator account was recorded from 185[.]225[.]69[.]222 (Budapest, Hungary). Threat intelligence reported a 100% abuse score, with 6 of 92 security vendors flagging the IP as malicious. However, this IP was not associated with the preceding failed attempts, so a direct connection between the events could not be established.
+On 2026-10-29, multiple failed logon attempts targeting different usernames were recorded on mts-dc.mts.local, consistent with potential password-spray activity. At 06:12:28 UTC, a successful NTLM network logon using the administrator account was recorded from 185[.]225[.]69[.]222 (Budapest, Hungary). Threat intelligence reported a 100% abuse score, with 6 of 92 security vendors flagging the IP as malicious. However, this IP was not associated with the preceding failed attempts, so a direct connection between the events could not be established.
 
 Domain-wide searches found no further malicious activity involving the administrator account or other suspicious domain activity before or after the successful logon. However, unauthorized access cannot be ruled out.
 
